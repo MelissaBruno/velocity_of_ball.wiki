@@ -31,4 +31,4 @@ alt="Demo Video" width="402" height="217" border="10" /></a>
 
 ### **Code can be found [here](https://github.com/MelissaBruno/velocity_of_ball/blob/master/VelocityOfBall.ino).**
 
-At line 27 and line 32, the program is waiting to see if the values being read from the sensor, `sensor1Value` and `sensor2Value`, pass a certain threshold. My thresholds were 800 and 830, but this value will change if you are in a brighter or darker room than me. Uncomment lines 24 and 25 so preview the analog pin readings and adjust for your settings.
+At line 27 and line 32, the program is waiting to see if the values being read from the sensor, `sensor1Value` and `sensor2Value`, pass a certain threshold. My thresholds were 800 and 830, but this value will change if you are in a brighter or darker room than me. Uncomment lines 24 and 25 to preview the analog pin readings and adjust the thresholds for your settings.
